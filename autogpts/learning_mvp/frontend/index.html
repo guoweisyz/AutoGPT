@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>能力驱动学习平台（试运行）</title>
+  <link rel="stylesheet" href="/frontend/style.css" />
+</head>
+<body>
+  <header>
+    <h1>能力驱动学习平台（英语 + 数学）</h1>
+    <p>家长登录后创建孩子并生成每日学习计划</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1) 家长注册 / 登录</h2>
+      <div class="row">
+        <input id="phone" placeholder="手机号" />
+        <input id="password" type="password" placeholder="密码" />
+      </div>
+      <div class="row">
+        <button id="btn-register">注册</button>
+        <button id="btn-login">登录</button>
+      </div>
+      <p id="auth-status" class="status"></p>
+    </section>
+
+    <section>
+      <h2>2) 创建学生</h2>
+      <div class="row">
+        <input id="nickname" placeholder="孩子昵称" />
+        <button id="btn-create-student">创建</button>
+      </div>
+      <p id="student-status" class="status"></p>
+    </section>
+
+    <section>
+      <h2>3) 测评与计划</h2>
+      <div class="row">
+        <input id="student-id" placeholder="学生ID" />
+        <select id="subject">
+          <option value="math">math</option>
+          <option value="english">english</option>
+        </select>
+      </div>
+      <div class="row">
+        <button id="btn-start-assessment">开始测评</button>
+        <input id="correct-rate" placeholder="测评正确率 0~1" value="0.7" />
+        <button id="btn-submit-assessment">提交测评</button>
+      </div>
+      <div class="row">
+        <button id="btn-get-plan">获取今日计划</button>
+      </div>
+      <pre id="plan-output"></pre>
+    </section>
+
+    <section>
+      <h2>4) 提交练习 / 查看复习 / 周报</h2>
+      <div class="row">
+        <input id="question-id" placeholder="题目ID" />
+        <input id="answer" placeholder="作答内容" />
+        <button id="btn-submit-answer">提交答案</button>
+      </div>
+      <div class="row">
+        <button id="btn-review">今日复习</button>
+        <button id="btn-report">家长周报</button>
+      </div>
+      <pre id="report-output"></pre>
+    </section>
+  </main>
+
+  <script src="/frontend/app.js"></script>
+</body>
+</html>
